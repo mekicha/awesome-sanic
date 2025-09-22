@@ -58,6 +58,7 @@
 - [SanicApiKey](https://github.com/Quiec/sanicapikey): Simple api key based authentication.
 - [Sanic-Auth](https://github.com/pyx/sanic-auth): A tiny extension provide a decorator @auth.login_required, without Authentication algorithm & Session manage (sanic-session can work togather).
 - [Sanic-Beskar](https://github.com/pahrohfit/sanic-beskar): Strong, Simple, and Precise security for Sanic APIs.
+- [Sanic-Authz](https://github.com/officialpycasbin/sanic-authz): An authorization middleware for Sanic which is based on PyCasbin.
 
 
 ### Development
